@@ -6,6 +6,10 @@ Everything runs locally and for free: FastAPI, Ollama (`llama3.2:3b` and `nomic-
 
 ![The tutor answering with a diagram, then refusing an off-topic question](docs/screenshot.png)
 
+## Demo video
+
+[Watch the demo (2 min 13 s)](demo/ai-tutor-demo.mp4)
+
 ## Run it
 
 You need Python 3.10 or newer and [Ollama](https://ollama.com).
@@ -233,6 +237,7 @@ app/
   main.py      API endpoints
 static/        web page and the 6 diagrams
 data/          images.json, plus one folder per uploaded PDF (not in git)
+demo/          demo video
 scripts/       calibrate, chunk_experiment, eval
 tests/         pytest tests and golden.json
 ```
